@@ -51,7 +51,7 @@ No build step or dependencies need installing. The page only needs an internet c
 ## Project files
 
 ```
-typing-stats.html     The web app (HTML, CSS and JS in one file)
+index.html     The web app (HTML, CSS and JS in one file)
 typing_analysis.py    The original Python version of the analysis
 README.md             This file
 ```
